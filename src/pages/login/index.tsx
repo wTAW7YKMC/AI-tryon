@@ -5,7 +5,7 @@ import type React from 'react'
 
 const Login: React.FC = () => {
   const handleLoginSuccess = async (_user: any) => {
-    const path = '/pages/home/index' // home path
+    const path = '/pages/profile/index'
     try {
       switchTab({url: path})
     } catch (_e) {
@@ -14,7 +14,7 @@ const Login: React.FC = () => {
   }
 
   return (
-    <View>
+    <View className="min-h-screen bg-background flex items-center justify-center p-4">
       <LoginPanel onLoginSuccess={handleLoginSuccess} />
     </View>
   )

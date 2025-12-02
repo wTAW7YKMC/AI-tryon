@@ -1,25 +1,37 @@
-const pages = ['pages/home/index', 'pages/login/index']
+const pages = [
+  'pages/wardrobe/index',
+  'pages/profile/index',
+  'pages/tryon/index',
+  'pages/settings/index',
+  'pages/login/index'
+]
 
-//  To fully leverage TypeScript's type safety and ensure its correctness, always enclose the configuration object within the global defineAppConfig helper function.
 export default defineAppConfig({
   pages,
   tabBar: {
-    // at least two items are required
+    color: '#999999',
+    selectedColor: '#FF6B35',
+    backgroundColor: '#ffffff',
+    borderStyle: 'white',
     list: [
       {
-        pagePath: 'pages/home/index',
-        text: 'Home'
+        pagePath: 'pages/wardrobe/index',
+        text: 'AI衣橱',
+        iconPath: './assets/images/unselected/wardrobe.png',
+        selectedIconPath: './assets/images/selected/wardrobe.png'
+      },
+      {
+        pagePath: 'pages/profile/index',
+        text: '我的',
+        iconPath: './assets/images/unselected/profile.png',
+        selectedIconPath: './assets/images/selected/profile.png'
       }
-      // {
-      //     pagePath: 'pages/welcome/index',
-      //     text: 'welcome'
-      // }
     ]
   },
   window: {
     backgroundTextStyle: 'light',
-    navigationBarBackgroundColor: '#fff',
-    navigationBarTitleText: 'WeChat',
+    navigationBarBackgroundColor: '#ffffff',
+    navigationBarTitleText: 'AI试衣小程序',
     navigationBarTextStyle: 'black'
   }
 })
